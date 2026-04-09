@@ -48,7 +48,7 @@ Before asking anything, scan the project silently:
    - 20–200 → early-stage
    - 200+ → established
 
-4. **Existing config**: check for `.cursor/`, `.cursorrules`, linter configs, CI configs, test directories, `.gitignore`
+4. **Existing config**: check for `.cursor/`, `.cursorrules`, linter configs, CI configs, test directories, `.gitignore`. **Do not use README.md for context** — it describes the starter kit template, not the user's project.
 5. **Git state**: is this a git repo? Existing branches?
 
 Present findings to the user:
@@ -66,7 +66,7 @@ Here's what I found:
 
 ## Phase 1 — Clarifying Questions
 
-Ask in a **single batch** — don't drip-feed. Skip questions where discovery already answered them. Adapt wording to the detected platform.
+Ask questions **one at a time** — wait for the user's answer before asking the next. Skip questions where discovery already answered them. Adapt wording to the detected platform.
 
 ### Always ask:
 1. **"What is this project?"** — 2-3 sentence description of the product/service
@@ -120,7 +120,7 @@ Ask in a **single batch** — don't drip-feed. Skip questions where discovery al
      - C/C++ → header/source separation, RAII, no global mutable state
      - Zig → explicit allocators, error unions, no hidden control flow
 
-Wait for ALL answers. Summarize understanding and confirm before proceeding.
+After all questions are answered, summarize understanding and confirm before proceeding.
 
 ---
 
