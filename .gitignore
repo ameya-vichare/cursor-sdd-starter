@@ -1,0 +1,38 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/settings.json
+*.swp
+*.swo
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.p8
+
+# Dependencies
+node_modules/
+.venv/
+.gradle/
+__pycache__/
+.build/
+dist/
+build/
+vendor/
+_build/
+deps/
+.mix/
+Pods/
+target/
+zig-out/
+zig-cache/
+
+# Logs
+*.log
+logs/
