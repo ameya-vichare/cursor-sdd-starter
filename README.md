@@ -4,9 +4,26 @@ A platform-agnostic Cursor IDE setup for engineering teams. Provides a skill-dri
 
 ## Quick Start
 
+### Copy into an existing project
+
+```bash
+git clone https://github.com/ameya-vichare/cursor-sdd-starter
+cp -rn cursor-sdd-starter/.cursor cursor-sdd-starter/docs cursor-sdd-starter/tasks \
+       cursor-sdd-starter/PROJECT.md \
+       /path/to/your-project/
+```
+
+If `.cursor` already exists in your project, copy the skills manually:
+
+```bash
+cp -rn cursor-sdd-starter/.cursor/skills/cursor-setup \
+        cursor-sdd-starter/.cursor/skills/new-feature \
+        /path/to/your-project/.cursor/skills/
+```
+
 ### Interactive Setup (recommended)
 
-Copy this starter into your project, then invoke the setup wizard in Cursor:
+Invoke the setup wizard in Cursor:
 
 ```
 @cursor-setup
